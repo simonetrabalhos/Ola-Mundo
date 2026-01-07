@@ -1,4 +1,5 @@
 # Olá, Mundo
- Primeiro repositório versionado
+Primeiro repositório versionado
 
- Repositório criado durante uma aula de Git e Github.
+Repositório criado durante uma aula de Git e Github.
+Arquivo alterado em aula sobre edição.
